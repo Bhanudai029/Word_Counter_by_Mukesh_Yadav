@@ -1,6 +1,31 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="colorPrimary">#008577</color>
-    <color name="colorPrimaryDark">#00574B</color>
-    <color name="colorAccent">#D81B60</color>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#6200EE</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="teal_200">#03DAC5</color>
+    <color name="teal_700">#018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Material 3 Colors -->
+    <color name="seed">#43A047</color> <!-- Vibrant Green -->
+    <color name="md_theme_light_primary">#2E7D32</color>
+    <color name="md_theme_light_onPrimary">#FFFFFF</color>
+    <color name="md_theme_light_primaryContainer">#A5D6A7</color>
+    <color name="md_theme_light_onPrimaryContainer">#003300</color>
+    <color name="md_theme_light_secondary">#558B2F</color>
+    <color name="md_theme_light_onSecondary">#FFFFFF</color>
+    <color name="md_theme_light_secondaryContainer">#DCEDC8</color>
+    <color name="md_theme_light_onSecondaryContainer">#1B3303</color>
+    <color name="md_theme_light_background">#F1F8E9</color>
+    <color name="md_theme_light_onBackground">#1B1B1B</color>
+    <color name="md_theme_light_surface">#FFFFFF</color>
+    <color name="md_theme_light_onSurface">#1B1B1B</color>
+
+    
+    <!-- Header Colors -->
+    <color name="colorHeaderPink">#F06292</color>
+    <color name="colorBadgeBackground">#37474F</color>
+    <color name="colorBadgeText">#FFFFFF</color>
 </resources>
